@@ -1618,6 +1618,33 @@ body.brand-home .brand-footer__inner {
 }
 
 
+/* Four photos sit in a two-column gallery */
+
+.page-city .gallery__grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.page-city .gallery__grid img {
+  height: 320px;
+}
+
+
+/* The labelled aerial view shows in full above the walking times */
+
+.nearby__map {
+  margin: 0 0 2rem;
+}
+
+.nearby__map img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  border-radius: var(--radius);
+}
+
+
 /* Three sleep cards sit in one row on wide screens */
 
 .page-city .sleep-grid {
@@ -1643,6 +1670,14 @@ body.brand-home .brand-footer__inner {
 
   .page-city .sleep-grid {
     grid-template-columns: 1fr;
+  }
+
+  .page-city .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-city .gallery__grid img {
+    height: 240px;
   }
 
   .page-city .nearby .how-list__num {
