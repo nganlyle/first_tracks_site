@@ -1564,3 +1564,89 @@ body.brand-home .brand-footer__inner {
     height: 165px;
   }
 }
+
+
+/* ===================================================
+   URBAN CULTURE AT SOLE / CITY PROPERTY PAGE
+   Shares the mountain page layout; only the hero
+   motif, the amenity markers and a few details differ.
+   =================================================== */
+
+.hero--city {
+  background: linear-gradient(
+    180deg,
+    #1B1A17 0%,
+    var(--pine-950) 55%,
+    var(--pine-800) 100%
+  );
+}
+
+.hero__contour--city {
+  opacity: 0.22;
+}
+
+.hero__contour--city path {
+  stroke-width: 1.2;
+}
+
+
+/* Amenity markers: a small sun for the highlights,
+   an open ring for the everyday comforts */
+
+.city-mark {
+  flex: none;
+
+  display: inline-block;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+
+  border: 1.5px solid var(--pine-700);
+}
+
+.city-mark--signature {
+  width: 14px;
+  height: 14px;
+
+  border: 0;
+
+  background: var(--amber-500);
+
+  box-shadow: 0 0 0 3px rgba(227, 168, 92, 0.25);
+}
+
+
+/* Three sleep cards sit in one row on wide screens */
+
+.page-city .sleep-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* Walking times use the numbered list styling,
+   with a fixed column so the places line up */
+
+.page-city .nearby .how-list {
+  margin-bottom: 0;
+}
+
+.page-city .nearby .how-list__num {
+  flex: none;
+
+  min-width: 4.5rem;
+}
+
+
+@media (max-width: 720px) {
+
+  .page-city .sleep-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-city .nearby .how-list__num {
+    min-width: 3.75rem;
+  }
+
+}
