@@ -174,7 +174,7 @@ section {
   display: block;
 
   width: auto;
-  height: clamp(2.4rem, 6vw, 3rem);
+  height: clamp(2.2rem, 5.5vw, 2.7rem);
 }
 
 
@@ -793,7 +793,7 @@ body.brand-home .brand-logo__img {
   display: block;
 
   width: auto;
-  height: clamp(3.4rem, 9vw, 4.75rem);
+  height: clamp(3rem, 8vw, 4.1rem);
 }
 
 
