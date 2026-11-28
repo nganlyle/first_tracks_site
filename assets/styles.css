@@ -1564,3 +1564,245 @@ body.brand-home .brand-footer__inner {
     height: 165px;
   }
 }
+
+
+/* ===================================================
+   URBAN CULTURE AT SOLE / CITY PROPERTY PAGE
+   Shares the mountain page layout; only the hero
+   motif, the amenity markers and a few details differ.
+   =================================================== */
+
+.hero.hero--city {
+  background: var(--snow-100);
+  color: var(--charcoal-900);
+
+  padding-bottom: 4.5rem;
+}
+
+.hero--city .nav {
+  max-width: 1080px;
+}
+
+.hero--city .nav__cta {
+  color: var(--charcoal-900);
+  border-color: rgba(36, 31, 27, 0.35);
+}
+
+.hero-split {
+  position: relative;
+  z-index: 2;
+
+  max-width: 1080px;
+  margin: 0 auto;
+  padding: 4rem 1.5rem 0;
+
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.hero--city .hero__content {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+}
+
+.hero--city .eyebrow {
+  color: var(--amber-500);
+}
+
+.hero--city h1 span {
+  color: var(--rust-500);
+  opacity: 1;
+}
+
+.hero--city .hero__sub {
+  color: #4A453D;
+}
+
+.hero--city .badge--outline {
+  color: var(--charcoal-900);
+  border-color: rgba(36, 31, 27, 0.35);
+}
+
+
+/* Arched photo with a low amber sun behind it */
+
+.hero-photo {
+  position: relative;
+  z-index: 0;
+}
+
+.hero-photo img {
+  display: block;
+
+  width: 100%;
+  height: 480px;
+
+  object-fit: cover;
+
+  border-radius: 240px 240px var(--radius) var(--radius);
+}
+
+.hero-photo::before {
+  content: "";
+
+  position: absolute;
+  z-index: -1;
+  top: -28px;
+  right: -24px;
+
+  width: 120px;
+  height: 120px;
+
+  border-radius: 50%;
+
+  background: var(--amber-300);
+}
+
+
+/* City accents carried through the page */
+
+.page-city .how-list__num {
+  color: var(--rust-500);
+}
+
+.page-city .button--secondary {
+  color: var(--charcoal-900);
+  border-color: var(--charcoal-900);
+}
+
+.page-city .button--secondary:hover {
+  color: var(--snow-050);
+  background: var(--charcoal-900);
+}
+
+.page-city .opening {
+  max-width: none;
+
+  background: var(--snow-100);
+}
+
+.page-city .opening__inner {
+  max-width: 732px;
+  margin: 0 auto;
+}
+
+
+/* Amenity markers: a small sun for the highlights,
+   an open ring for the everyday comforts */
+
+.city-mark {
+  flex: none;
+
+  display: inline-block;
+
+  width: 12px;
+  height: 12px;
+
+  border-radius: 50%;
+
+  border: 1.5px solid var(--pine-700);
+}
+
+.city-mark--signature {
+  width: 14px;
+  height: 14px;
+
+  border: 0;
+
+  background: var(--amber-500);
+
+  box-shadow: 0 0 0 3px rgba(227, 168, 92, 0.25);
+}
+
+
+/* Four photos sit in a two-column gallery */
+
+.page-city .gallery__grid {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.page-city .gallery__grid img {
+  height: 320px;
+}
+
+
+/* The labelled aerial view shows in full above the walking times */
+
+.nearby__map {
+  margin: 0 0 2rem;
+}
+
+.nearby__map img {
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  border-radius: var(--radius);
+}
+
+
+/* Three sleep cards sit in one row on wide screens */
+
+.page-city .sleep-grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+
+/* Walking times use the numbered list styling,
+   with a fixed column so the places line up */
+
+.page-city .nearby .how-list {
+  margin-bottom: 0;
+}
+
+.page-city .nearby .how-list__num {
+  flex: none;
+
+  min-width: 4.5rem;
+}
+
+
+@media (max-width: 720px) {
+
+  .page-city .sleep-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .page-city .gallery__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-split {
+    grid-template-columns: 1fr;
+    gap: 2.25rem;
+
+    padding: 2.5rem 1.15rem 0;
+  }
+
+  .hero-photo img {
+    height: 320px;
+
+    border-radius: 160px 160px var(--radius) var(--radius);
+  }
+
+  .hero-photo::before {
+    top: -18px;
+    right: -8px;
+
+    width: 80px;
+    height: 80px;
+  }
+
+  .page-city .gallery__grid img {
+    height: 240px;
+  }
+
+  .page-city .nearby .how-list__num {
+    min-width: 3.75rem;
+  }
+
+}
