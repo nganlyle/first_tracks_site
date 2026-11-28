@@ -972,10 +972,10 @@ body.brand-home .property-card__image:hover img {
 
 
 /* ---------------------------------------------------
-   Lake placeholder
+   City placeholder
 --------------------------------------------------- */
 
-body.brand-home .property-card__image--lake {
+body.brand-home .property-card__image--city {
   display: flex;
 
   align-items: center;
@@ -989,7 +989,7 @@ body.brand-home .property-card__image--lake {
     );
 }
 
-body.brand-home .property-card__image--lake span {
+body.brand-home .property-card__image--city span {
   margin: 0;
   padding: 0;
 
