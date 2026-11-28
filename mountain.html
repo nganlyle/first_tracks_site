@@ -75,7 +75,7 @@ content="South Light Stays"
 
 <meta
 property="og:image"
-content="https://southlightstays.ca/assets/monashee_living.jpg"
+content="https://southlightstays.ca/assets/photos/monashee_living2.jpg"
 
 >
 
@@ -101,7 +101,7 @@ content="A comfortable ski vacation rental at Big White Ski Resort in British Co
 
 <meta
 name="twitter:image"
-content="https://southlightstays.ca/assets/monashee_living.jpg"
+content="https://southlightstays.ca/assets/photos/monashee_living2.jpg"
 
 >
 
@@ -112,8 +112,16 @@ content="https://southlightstays.ca/assets/monashee_living.jpg"
     "@context": "https://schema.org",
     "@type": "VacationRental",
     "name": "First Tracks at the Monashee Inn",
-    "description": "A ski vacation rental at Big White Ski Resort in British Columbia.",
+    "alternateName": ["First Tracks", "Monashee Inn Big White"],
+    "description": "A 620 sq ft corner condo at the Monashee Inn, Big White Ski Resort, British Columbia, with a private indoor sauna, electric fireplace and ski-out access to three express lifts. Sleeps 4.",
     "url": "https://southlightstays.ca/mountain.html",
+    "image": [
+      "https://southlightstays.ca/assets/photos/monashee_living2.jpg",
+      "https://southlightstays.ca/assets/photos/monashee_living.jpg",
+      "https://southlightstays.ca/assets/photos/monashee_bed.jpg",
+      "https://southlightstays.ca/assets/photos/monashee_sauna.jpg",
+      "https://southlightstays.ca/assets/photos/monashee_kitch.jpg"
+    ],
     "brand": {
       "@type": "Brand",
       "name": "South Light Stays"
@@ -121,9 +129,30 @@ content="https://southlightstays.ca/assets/monashee_living.jpg"
     "address": {
       "@type": "PostalAddress",
       "addressLocality": "Big White",
-      "addressRegion": "British Columbia",
+      "addressRegion": "BC",
       "addressCountry": "CA"
-    }
+    },
+    "containsPlace": {
+      "@type": "Accommodation",
+      "additionalType": "EntirePlace",
+      "numberOfBedrooms": 1,
+      "occupancy": { "@type": "QuantitativeValue", "maxValue": 4 },
+      "floorSize": { "@type": "QuantitativeValue", "value": 620, "unitCode": "FTK" },
+      "bed": [
+        { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "King" },
+        { "@type": "BedDetails", "numberOfBeds": 1, "typeOfBed": "Sofa bed" }
+      ],
+      "amenityFeature": [
+        { "@type": "LocationFeatureSpecification", "name": "Sauna", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Fireplace", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Ski-in/ski-out", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Wifi", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Free parking", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Kitchen", "value": true },
+        { "@type": "LocationFeatureSpecification", "name": "Dishwasher", "value": true }
+      ]
+    },
+    "sameAs": ["https://airbnb.ca/h/firsttracks"]
   }
   </script>
 
